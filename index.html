@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Piyush Omraj Dubley | Data Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#08090d;--panel:#12141c;--muted:#a7a9b4;--red:#e50914;--line:#292c37}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:#f6f6f8;font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}
+.nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:18px 6%;background:linear-gradient(#08090df2,#08090dca);backdrop-filter:blur(8px)}
+.logo{font-weight:900;letter-spacing:2px;color:var(--red);font-size:24px}
+.navlinks{display:flex;gap:22px;color:#ddd;font-size:13px}.navlinks a:hover{color:var(--red)}
+.hero{min-height:550px;display:flex;align-items:center;padding:70px 8%;position:relative;overflow:hidden;background:radial-gradient(ellipse at 78% 45%,#4d1021 0%,#20101b 22%,transparent 50%),linear-gradient(110deg,#08090d 35%,#15101a)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#08090d 0%,transparent 75%),linear-gradient(0deg,#08090d,transparent 30%);pointer-events:none}
+.hero-content{max-width:680px;position:relative;z-index:1}
+.eyebrow{color:#e50914;font-weight:bold;letter-spacing:3px;font-size:12px}
+.hero h1{font-size:clamp(40px,7vw,76px);line-height:.98;margin:16px 0}.hero h1 span{color:var(--red)}
+.hero p{color:#c7c8ce;max-width:580px;line-height:1.7}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0}
+.chip{border:1px solid #444653;padding:8px 12px;border-radius:20px;color:#e4e4e8;font-size:12px}
+.btn{display:inline-block;background:var(--red);padding:12px 18px;border-radius:4px;font-weight:bold;font-size:13px;margin:6px 8px 0 0}
+.btn.secondary{background:#282a32}
+section{padding:38px 6%}
+.section-title{display:flex;align-items:center;gap:12px;font-size:22px;margin:0 0 22px}
+.section-title:before{content:"";width:4px;height:24px;background:var(--red);border-radius:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:linear-gradient(145deg,#191b25,#101117);border:1px solid var(--line);border-radius:9px;padding:20px;transition:.2s}
+.card:hover{transform:translateY(-4px);border-color:#5d2630}
+.card h3{margin:0 0 10px;font-size:16px}
+.card p{color:var(--muted);font-size:13px;line-height:1.65;margin:0}
+.card .tag{display:inline-block;color:#ff6b75;font-size:11px;margin-top:14px;letter-spacing:1px}
+.profile{display:grid;grid-template-columns:180px 1fr;gap:25px;align-items:center}
+.avatar{width:160px;height:160px;border-radius:14px;background:linear-gradient(135deg,#e50914,#391322 65%,#161822);display:grid;place-items:center;font-size:52px;font-weight:900;box-shadow:0 12px 40px #e5091420}
+.profile p{color:var(--muted);line-height:1.7}
+.skill-list{display:flex;flex-wrap:wrap;gap:10px}
+.skill{background:#1a1c25;border:1px solid #30333e;padding:10px 13px;border-radius:5px;font-size:13px}
+.timeline{border-left:2px solid #343641;padding-left:20px}
+.timeline-item{margin:0 0 22px;position:relative}
+.timeline-item:before{content:"";position:absolute;left:-27px;top:4px;width:10px;height:10px;border-radius:50%;background:var(--red)}
+.timeline-item h3{margin:0 0 5px}
+.timeline-item p{color:var(--muted);font-size:13px;margin:0}
+.contact{background:linear-gradient(120deg,#17121a,#101117);border:1px solid var(--line);border-radius:12px;padding:25px}
+.contact p{color:var(--muted);line-height:1.8}.contact a{color:#ff6b75}
+.footer{text-align:center;color:#777985;padding:28px;font-size:12px;border-top:1px solid #1c1e27}
+@media(max-width:650px){.nav{padding:14px 5%}.navlinks{gap:10px;font-size:11px}.hero{padding:55px 6%;min-height:500px}.profile{grid-template-columns:1fr}.avatar{width:110px;height:110px;font-size:38px}section{padding:30px 5%}}
+
+/* ---- polish & animation ---- */
+body{font-family:'Inter',Arial,sans-serif}
+h1,h2,h3,.logo{font-family:'Space Grotesk',Arial,sans-serif}
+section{scroll-margin-top:60px;max-width:1200px;margin:auto}
+a:focus-visible{outline:2px solid #ff6b75;outline-offset:3px}
+#bar{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--red);transform-origin:left;transform:scaleX(0);z-index:20}
+#net{position:absolute;inset:0;width:100%;height:100%}
+.navlinks a{position:relative;padding:4px 0;transition:color .2s}
+.navlinks a:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--red);transform:scaleX(0);transition:transform .25s}
+.navlinks a:hover:after,.navlinks a.on:after{transform:scaleX(1)}
+.typed{min-height:1.5em;font:600 18px 'Space Grotesk',sans-serif;color:#ff6b75}
+.typed:after{content:"|";animation:blink 1s steps(1) infinite}
+.hero-content>*{animation:rise .7s both}
+.hero-content>:nth-child(2){animation-delay:.1s}.hero-content>:nth-child(3){animation-delay:.2s}
+.hero-content>:nth-child(4){animation-delay:.3s}.hero-content>:nth-child(5){animation-delay:.4s}
+.hero-content>:nth-child(n+6){animation-delay:.5s}
+.btn{transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px #e5091455}
+.card{position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;inset:0;background:radial-gradient(240px circle at var(--x,50%) var(--y,50%),#e5091426,transparent 70%);opacity:0;transition:opacity .25s;pointer-events:none}
+.card:hover:before{opacity:1}
+.card>*{position:relative}
+.skill{transition:transform .2s,border-color .2s,background .2s}
+.skill:hover{transform:translateY(-3px);border-color:var(--red);background:#2a151c}
+.avatar{animation:glow 3.5s ease-in-out infinite}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}
+.js .rv.in{opacity:1;transform:none}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes glow{50%{box-shadow:0 12px 55px #e5091466}}
+@media(max-width:480px){.nav{flex-direction:column;gap:10px}section{scroll-margin-top:90px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+/* pop-up effects */
+.js .rv{opacity:0;transform:translateY(20px) scale(.88);transition:opacity .45s,transform .6s cubic-bezier(.34,1.56,.64,1)}
+.js .rv.in{opacity:1;transform:none}
+.chip{animation:pop .5s cubic-bezier(.34,1.56,.64,1) both;animation-delay:.6s}
+.chip:nth-child(2){animation-delay:.72s}.chip:nth-child(3){animation-delay:.84s}
+@keyframes pop{from{opacity:0;transform:scale(.5)}}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<div id="bar"></div>
+<nav class="nav">
+<a class="logo" href="#home">PIYUSH<span style="color:white">.</span></a>
+<div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+</nav>
+
+<header class="hero" id="home">
+<canvas id="net" aria-hidden="true"></canvas>
+<div class="hero-content">
+<div class="eyebrow">PORTFOLIO • DATA & TECHNOLOGY</div>
+<h1>PIYUSH OMRAJ<br><span>DUBLEY</span></h1>
+<div class="typed" id="typed">Aspiring Data Engineer</div>
+<p>BCA student and aspiring Data Engineer / Data Analyst, exploring how Python, SQL and data tools can turn raw information into meaningful insights.</p>
+<div class="chips"><span class="chip">BCA • 2nd Year</span><span class="chip">Fresher</span><span class="chip">Nagpur, Maharashtra</span></div>
+<a class="btn" href="#projects">Explore My Work ↓</a>
+<a class="btn secondary" href="#contact">Contact Me</a>
+</div>
+</header>
+
+<section id="about">
+<h2 class="section-title">ABOUT ME</h2>
+<div class="profile">
+<div class="avatar">PD</div>
+<div>
+<h3>Curious mind. Data-driven future.</h3>
+<p>I am currently pursuing BCA and building my foundation in programming, data analysis, and data engineering. I enjoy learning technology hands-on and aim to grow into an entry-level role where I can work with data, develop practical solutions, and keep improving.</p>
+<p><b>Career interests:</b> Data Engineering, Data Analytics, AI/ML.</p>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="section-title">SKILLS UNIVERSE</h2>
+<div class="skill-list"><span class="skill">Python</span><span class="skill">SQL</span><span class="skill">C</span><span class="skill">C++</span><span class="skill">NumPy</span><span class="skill">Matplotlib</span><span class="skill">Scikit-learn</span><span class="skill">HTML</span><span class="skill">CSS</span></div>
+</section>
+
+<section id="projects">
+<h2 class="section-title">PROJECTS & ORIGINALS</h2>
+<div class="grid">
+<div class="card">
+<h3>Data Analysis Project</h3>
+<p>Project showcase slot for a pandas-based dataset exploration: data shape, column types, missing values, summary statistics and insights.</p>
+<span class="tag">PYTHON • PANDAS</span>
+</div>
+<div class="card">
+<h3>Machine Learning Project</h3>
+<p>Project showcase slot for a beginner ML workflow: dataset preparation, model training, evaluation and results.</p>
+<span class="tag">MACHINE LEARNING</span>
+</div>
+<div class="card">
+<h3>Indian Cities Weather Pipeline</h3>
+<p>An ETL pipeline that fetches daily weather data for four Indian cities using the Open-Meteo API. It stores raw JSON, transforms and validates the data with pandas, loads the cleaned results into SQLite, and generates SQL reports.</p>
+<span class="tag">PYTHON • PANDAS • SQLITE • SQL • ETL</span>
+<p style="margin-top:16px"><a class="btn secondary" href="https://github.com/dubleypiyush99-ship-it/Weather-pipeline" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a></p>
+</div>
+</div>
+<p style="color:#858793;font-size:12px;margin-top:14px">The Data Analysis and Machine Learning cards are upcoming project slots. The Weather Pipeline card links to its GitHub repository.</p>
+</section>
+
+<section id="education">
+<h2 class="section-title">THE FULL STORY • EDUCATION</h2>
+<div class="timeline">
+<div class="timeline-item"><h3>Bachelor of Computer Applications (BCA)</h3><p>Currently pursuing • 2nd Year</p></div>
+<div class="timeline-item"><h3>12th — Pandit Bacchraj Vyas Vidyalaya</h3><p>Completed in 2024</p></div>
+<div class="timeline-item"><h3>10th — SomalWar School</h3><p>Completed in 2022</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">LET'S CONNECT</h2>
+<div class="contact">
+<h3>Open to learning, collaboration & opportunities</h3>
+<p>
+Email: <a href="mailto:dubleypiyush99@gmail.com">dubleypiyush99@gmail.com</a><br>
+Phone: <a href="tel:+919960154992">+91 9960154992</a><br>
+Location: Nagpur, Maharashtra<br>
+LinkedIn: <a href="https://www.linkedin.com/in/piyush-dubley-214aa7420/" target="_blank" rel="noopener">linkedin.com/in/piyush-dubley-214aa7420</a>
+</p>
+</div>
+</section>
+
+<footer class="footer">© 2026 Piyush Omraj Dubley • Built with curiosity and code.</footer>
+
+<script>
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const bar=document.getElementById('bar'),links=[...document.querySelectorAll('.navlinks a')];
+addEventListener('scroll',()=>{
+  bar.style.transform=`scaleX(${scrollY/(document.documentElement.scrollHeight-innerHeight)||0})`;
+  let id='';document.querySelectorAll('section').forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.4)id=s.id});
+  links.forEach(a=>a.classList.toggle('on',a.hash==='#'+id));
+},{passive:true});
+
+if('IntersectionObserver' in window&&!still){
+  document.documentElement.classList.add('js');
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const el=e.target;const d=[...el.parentNode.children].indexOf(el)*80;el.style.transitionDelay=d+'ms';el.classList.add('in');io.unobserve(el);
+    setTimeout(()=>{el.classList.remove('rv','in');el.style.transitionDelay=''},700+d)}}),{threshold:.1});
+  document.querySelectorAll('.section-title,.profile,.skill,.card,.timeline-item,.contact').forEach(el=>{el.classList.add('rv');io.observe(el)});
+}
+
+document.querySelectorAll('.card').forEach(c=>c.addEventListener('pointermove',e=>{
+  const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px');
+}));
+
+const roles=['Aspiring Data Engineer','Aspiring Data Analyst','Python & SQL Learner'],t=document.getElementById('typed');
+if(!still){let i=0,n=0,d=1;(function type(){
+  const w=roles[i];n+=d;t.textContent=w.slice(0,n);let wait=d>0?75:35;
+  if(n===w.length){d=-1;wait=1600}else if(n===0){d=1;i=(i+1)%roles.length}
+  setTimeout(type,wait)})();}
+
+/* animated data network in the hero */
+const cv=document.getElementById('net'),cx=cv.getContext('2d');let W,H,P=[];
+function size(){W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight;
+  P=Array.from({length:Math.min(70,W/16|0)},()=>({x:Math.random()*W,y:Math.random()*H,a:Math.random()-.5,b:Math.random()-.5}))}
+function draw(){cx.clearRect(0,0,W,H);
+  P.forEach((p,i)=>{if(!still){p.x+=p.a*.6;p.y+=p.b*.6}if(p.x<0||p.x>W)p.a*=-1;if(p.y<0||p.y>H)p.b*=-1;
+    cx.fillStyle='#ff6b75';cx.beginPath();cx.arc(p.x,p.y,2,0,7);cx.fill();
+    P.slice(i+1).forEach(q=>{const d=Math.hypot(p.x-q.x,p.y-q.y);if(d<120){cx.strokeStyle=`rgba(229,9,20,${(1-d/120)*.5})`;cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke()}})});
+  if(!still)requestAnimationFrame(draw)}
+addEventListener('resize',()=>{size();if(still)draw()});size();draw();
+</script>
+</body>
+</html>
