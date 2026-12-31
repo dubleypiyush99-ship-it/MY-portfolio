@@ -77,7 +77,7 @@ a:focus-visible{outline:2px solid #ff6b75;outline-offset:3px}
 @keyframes rise{from{opacity:0;transform:translateY(20px)}}
 @keyframes blink{50%{opacity:0}}
 @keyframes glow{50%{box-shadow:0 12px 55px #e5091466}}
-@media(max-width:480px){.nav{flex-direction:column;gap:10px}section{scroll-margin-top:90px}}
+@media(max-width:480px){.navlinks{flex-wrap:wrap;justify-content:center}.nav{flex-direction:column;gap:10px}section{scroll-margin-top:90px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
 /* pop-up effects */
 .js .rv{opacity:0;transform:translateY(20px) scale(.88);transition:opacity .45s,transform .6s cubic-bezier(.34,1.56,.64,1)}
@@ -93,7 +93,7 @@ a:focus-visible{outline:2px solid #ff6b75;outline-offset:3px}
 <div id="bar"></div>
 <nav class="nav">
 <a class="logo" href="#home">PIYUSH<span style="color:white">.</span></a>
-<div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+<div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
 </nav>
 
 <header class="hero" id="home">
@@ -146,6 +146,27 @@ a:focus-visible{outline:2px solid #ff6b75;outline-offset:3px}
 <p>An ETL pipeline that fetches daily weather data for four Indian cities using the Open-Meteo API. It stores raw JSON, transforms and validates the data with pandas, loads the cleaned results into SQLite, and generates SQL reports.</p>
 <span class="tag">PYTHON • PANDAS • SQLITE • SQL • ETL</span>
 <p style="margin-top:16px"><a class="btn secondary" href="https://github.com/dubleypiyush99-ship-it/Weather-pipeline" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a></p>
+</div>
+</div>
+</section>
+
+<section id="certifications">
+<h2 class="section-title">CERTIFICATIONS</h2>
+<div class="grid">
+<div class="card">
+<h3>EY–Microsoft AI Skills Passport</h3>
+<p>A program jointly offered by EY and Microsoft that built foundational skills in artificial intelligence.</p>
+<span class="tag">EY &amp; MICROSOFT • DEC 2026</span>
+</div>
+<div class="card">
+<h3>Data Science for Beginners</h3>
+<p>Completed the introductory data science course from Board Infinity.<br>Credential ID: 20260929-1316272</p>
+<span class="tag">BOARD INFINITY • SEP 2026</span>
+</div>
+<div class="card">
+<h3>Fullstack Web Development Using Python</h3>
+<p>Internship certificate for completing the program in fullstack web development using Python.<br>Credential ID: K25UFBC079</p>
+<span class="tag">EDVERCIITY • JUL 2026</span>
 </div>
 </div>
 </section>
